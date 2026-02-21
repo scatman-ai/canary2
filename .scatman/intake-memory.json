@@ -2,23 +2,41 @@
   "kind": "scatman.intake-memory",
   "version": 1,
   "repoFullName": "scatman-ai/canary2",
-  "updatedAt": "2026-02-21T12:43:54.658Z",
-  "repo": {
-    "provider": "github",
-    "repoId": "1163313049",
-    "defaultBranch": "main",
-    "initializedBy": "repo-onboarding"
-  },
+  "updatedAt": "2026-02-21T15:48:18.776Z",
   "memory": {
     "repoFullName": "scatman-ai/canary2",
-    "lastBranch": "main",
-    "preferredFastTrackType": null,
+    "lastBranch": "hotfix/memory-check-1",
+    "preferredFastTrackType": "docs",
     "recentRunCount": 0,
     "successfulRunCount": 0,
     "recentEstimateCount": 0,
     "lastRunId": null,
     "lastRunFinishedAt": null,
-    "updatedAt": "2026-02-21T12:43:54.658Z",
-    "sessions": []
+    "updatedAt": "2026-02-21T15:48:18.776Z",
+    "sessions": [
+      {
+        "sessionId": "e0e3f048-cb7d-445e-9445-ad7c22c48a00",
+        "status": "gathering",
+        "fastTrackType": "docs",
+        "repoFullName": "scatman-ai/canary2",
+        "branch": "hotfix/memory-check-1",
+        "originalMessage": "Docs update for onboarding flow. Keep minimal and developer-focused.",
+        "lastUserMessage": "Docs update for onboarding flow. Keep minimal and developer-focused.",
+        "lastAssistantMessage": null,
+        "checkpointCount": 2,
+        "planTitle": null,
+        "planScope": null,
+        "estimateMinUsd": null,
+        "estimateMaxUsd": null,
+        "estimateConfidence": null,
+        "estimateAccepted": false,
+        "workorderId": null,
+        "runId": null,
+        "archivedAt": null,
+        "archivedReason": null,
+        "createdAt": "2026-02-21T15:48:16.806Z",
+        "updatedAt": "2026-02-21T15:48:16.807Z"
+      }
+    ]
   }
 }
